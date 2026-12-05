@@ -1,77 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Trane Technologies",
-        "id": "4e27b302-b661-4e1d-ac6d-1b4931f4114d",
-        "title": "Analytics & Data Science Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775716824,
-        "date_posted": 1775714921,
-        "url": "https://careers.tranetechnologies.com/global/en/job/92502564",
-        "locations": [
-            "Minneapolis, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/Trane-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Hewlett Packard Enterprise",
-        "id": "76a26c72-015e-4cc9-8c41-67ead0955ae4",
-        "title": "Product Marketing Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775716393,
-        "date_posted": 1775714921,
-        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Product-Marketing-Intern_1202315-1",
-        "locations": [
-            "Spring, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Cloudflare",
-        "id": "05e0144d-4638-4675-a404-a01fc305640b",
-        "title": "Global Customer Services \u2013 AI Builder Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775728989,
-        "date_posted": 1775726376,
-        "url": "https://boards.greenhouse.io/cloudflare/jobs/7736663",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Cloudflare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Robert Bosch Venture Capital",
         "id": "bb1fd9d2-9d1b-4262-b5ff-bfc8e32edd2a",
@@ -113303,7 +113232,7 @@
         "company_name": "Baseten",
         "id": "1fefa123-5f4a-45e9-b0eb-c51de18773df",
         "title": "Fellow",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -184187,7 +184116,7 @@
         "company_name": "Nationwide",
         "id": "02d9e13e-0a78-4ac3-ac88-bcc860a02ee5",
         "title": "State Product Analyst Intern - Personal Lines",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -194544,7 +194473,7 @@
         "company_name": "Super",
         "id": "5381d494-c740-425b-9fff-4d9d0b1fe091",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -195054,7 +194983,7 @@
         "company_name": "CNA Insurance",
         "id": "282fc534-4cf8-4c34-b2b9-92e29bff62ce",
         "title": "Technology Internship - Software Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -201762,7 +201691,7 @@
         "company_name": "Ingredion",
         "id": "30dd5981-4dd4-4270-a114-1f8d10583205",
         "title": "Supply Chain Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -256617,7 +256546,7 @@
         "company_name": "Greenheck Group",
         "id": "f8aa999f-66d3-4ae6-b0bf-286944064197",
         "title": "Application Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -294740,7 +294669,7 @@
         "company_name": "Manulife Financial",
         "id": "544ce77e-7c9e-4a5b-906c-328f44f3e43c",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -297807,7 +297736,7 @@
         "company_name": "Meta",
         "id": "011d85a2-4a19-4a98-8741-666607401044",
         "title": "Research Scientist Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -324273,7 +324202,7 @@
         "company_name": "RTX",
         "id": "7ffed1dc-9635-4e2b-87f6-9098f3eab4ac",
         "title": "Electro-Optics Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -349773,7 +349702,7 @@
         "company_name": "LexisNexis Risk Solutions",
         "id": "5e330896-c4d5-49b9-815e-79ff21bc19c7",
         "title": "Product Management Intern - Insurance",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -362913,7 +362842,7 @@
         "company_name": "Trimble",
         "id": "92c56318-c58d-4fae-9c50-ea45969d0067",
         "title": "AI Automation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -367563,7 +367492,7 @@
         "company_name": "DreamWorks Animation",
         "id": "afbcd8c5-60ad-498a-905c-6a091dffe1a3",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367605,7 +367534,7 @@
         "company_name": "DreamWorks Animation",
         "id": "111a5ae2-cb1d-4c0a-9713-cddf5bff9aec",
         "title": "Studio Operations \u2013 Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367628,7 +367557,7 @@
         "company_name": "DreamWorks Animation",
         "id": "e832399b-6fc9-412c-8faf-1b119592a939",
         "title": "Streaming Platforms \u2013 Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367651,7 +367580,7 @@
         "company_name": "DreamWorks Animation",
         "id": "cd84e473-a1ed-43d0-aa60-ec9767d01242",
         "title": "Media Tech: Data \u2013 AI & Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367672,7 +367601,7 @@
         "company_name": "DreamWorks Animation",
         "id": "f634ba6c-43d0-4af8-9a2c-a7301b0b3296",
         "title": "Media Tech: Product & Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367717,7 +367646,7 @@
         "company_name": "DreamWorks Animation",
         "id": "7c550bda-63c1-4f24-a286-0415d6f94aa5",
         "title": "Media Tech: Data \u2013 AI & Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367786,7 +367715,7 @@
         "company_name": "DreamWorks Animation",
         "id": "11062ea1-3848-48c8-9f5c-dca8a645a06e",
         "title": "Advertising & Partnerships: Ad Products Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -372617,7 +372546,7 @@
         "company_name": "NBCUniversal",
         "id": "54a75919-6e10-4a6a-8257-af5ebf85bf60",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419061,6 +418990,51 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Preference Model",
+        "id": "bc6d749e-26aa-45ee-8c96-5b92e6a1846b",
+        "title": "Research Fellow - Alignment & Safety",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1796454554,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Preference-Model",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tactile Medical",
+        "id": "04c53469-2eb9-4dfa-9c39-559e2833adfd",
+        "title": "Payer Relations Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796461750,
+        "date_posted": 1796334814,
+        "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Tactile-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
