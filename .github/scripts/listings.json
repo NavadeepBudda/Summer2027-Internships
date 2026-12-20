@@ -1,29 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Nutanix",
-        "id": "a21bc663-d021-4a02-9d89-34b384c25c5d",
-        "title": "Software Engineering Intern - Python - SDN",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777010949,
-        "date_posted": 1777010891,
-        "url": "https://jobs.jobvite.com/nutanix/job/oFskyfwJ?nl=1&nl=1&fr=false",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Nutanix",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Stifel",
         "id": "22115bc7-24f2-41c3-bde2-365c65e14eb0",
@@ -1389,29 +1366,6 @@
             "Solihull, UK"
         ],
         "company_url": "https://simplify.jobs/c/Air-Liquide",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Anthropic",
-        "id": "e017280c-734c-4023-945e-28d06b72676c",
-        "title": "Anthropic Fellows Program Intern - Economics",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1777269342,
-        "date_posted": 1777010708,
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
-        "locations": [
-            "London, UK",
-            "SF",
-            "Ontario, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Anthropic",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
@@ -224275,7 +224229,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -363362,7 +363316,7 @@
         "company_name": "Microsoft",
         "id": "1f1efbc4-df6d-40b0-b90d-8831e116d0ca",
         "title": "Research Intern - Machine Learning for Biology and Healthcare",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -410402,7 +410356,7 @@
         "company_name": "University of Ottawa",
         "id": "d4365211-e1bf-4ff2-8a35-2895e03daa45",
         "title": "Assistant Intern - Au d\u00e9veloppement d'outils p\u00e9dagogiques interactifs et d'IA",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -420206,7 +420160,7 @@
         "company_name": "Intel",
         "id": "dc6fd4a9-f8d7-461e-9eb6-6b49fe1ec187",
         "title": "High Speed Serdes Post-Silicon Validation PEY Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -423643,7 +423597,7 @@
         "company_name": "Intel",
         "id": "fe13ac52-d8a3-4789-b368-16f276c11269",
         "title": "High Speed SerDes Logic Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
