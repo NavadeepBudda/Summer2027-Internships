@@ -1,144 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Stifel",
-        "id": "22115bc7-24f2-41c3-bde2-365c65e14eb0",
-        "title": "Data Analyst Intern - Summer 2026",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777039561,
-        "date_posted": 1777039502,
-        "url": "https://careers-stifel.icims.com/jobs/9137/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "St. Louis, MO"
-        ],
-        "company_url": "https://simplify.jobs/c/Stifel",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Savannah River National Laboratory",
-        "id": "dbb176e9-6cbd-4572-b528-893a2189379c",
-        "title": "Software Developer ASPIRE Undergraduate Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777039741,
-        "date_posted": 1777039591,
-        "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2048",
-        "locations": [
-            "North Augusta, SC"
-        ],
-        "company_url": "https://simplify.jobs/c/Savannah-River-National-Laboratory",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Robert Bosch Venture Capital",
-        "id": "37e2d03b-a044-4334-bab9-9949fc0d4015",
-        "title": "Vehicle Test Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777039741,
-        "date_posted": 1777039605,
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000122679019",
-        "locations": [
-            "Plymouth, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/Bosch",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Robert Bosch Venture Capital",
-        "id": "842cc8f9-2dde-46a5-b0c3-824fc9313220",
-        "title": "Automotive Technician Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777039741,
-        "date_posted": 1777039656,
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113214232",
-        "locations": [
-            "Plymouth, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/Bosch",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Royal Bank of Canada",
-        "id": "6d0a99c3-26b2-432f-a176-97fe6fe5ad14",
-        "title": "Global Asset Management \u2013 Product Management Intern",
-        "active": false,
-        "terms": [
-            "Fall 2026",
-            "Winter 2026"
-        ],
-        "date_updated": 1777039788,
-        "date_posted": 1777039550,
-        "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2026-Global-Asset-Management--Product-Management-Intern-Fall-Winter--8-months-_R-0000169633",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Palantir",
-        "id": "a40eeecb-2655-4172-8dad-cedc88e6fc40",
-        "title": "Year at Palantir \u2013 Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777039731,
-        "date_posted": 1777039500,
-        "url": "https://jobs.lever.co/palantir/9410b487-c6c0-4178-903c-3311ce6b1861/apply",
-        "locations": [
-            "Washington, DC"
-        ],
-        "company_url": "https://simplify.jobs/c/Palantir",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Leidos",
         "id": "8880c9fa-9858-424b-918f-c5f9157529f2",
@@ -35438,7 +35300,7 @@
         "company_name": "NewsBreak",
         "id": "ee5e38e3-bc10-4546-b6de-d39065ac25f1",
         "title": "Research Intern - Agent Reinforcement Learning Training",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -36202,30 +36064,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Kimley-Horn",
-        "id": "a9e4963e-9c03-4c04-baac-918844cc6375",
-        "title": "Experienced Civil Engineer-in-Training - Land Development",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1779835519,
-        "date_posted": 1777039609,
-        "url": "https://careers-kimley-horn.icims.com/jobs/23627/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "St Paul, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/Kimley-Horn",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -68517,7 +68355,7 @@
         "company_name": "1X",
         "id": "cce4a124-68d8-4941-9fff-ddbee5dfc0b3",
         "title": "AI Residency Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -224229,7 +224067,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -319493,7 +319331,7 @@
         "company_name": "Garda Capital Partners",
         "id": "1099db4b-84db-44c0-abbd-4f3675aaf6e0",
         "title": "Software Engineer Intern - C#",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -325581,29 +325419,6 @@
             "Topeka, KS"
         ],
         "company_url": "https://simplify.jobs/c/Peraton",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Stifel",
-        "id": "d3e3302c-314b-4f84-aa21-6fa5e88e2bb8",
-        "title": "Data Analyst Intern",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1793428202,
-        "date_posted": 1777037340,
-        "url": "https://stifel.jibeapply.com/jobs/9137?icims=1",
-        "locations": [
-            "St. Louis, MO"
-        ],
-        "company_url": "https://simplify.jobs/c/Stifel",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -359025,7 +358840,7 @@
         "company_name": "Atalanta",
         "id": "d351a269-c79d-416c-8fab-f91ef363ddee",
         "title": "Forward Deployed Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -368872,7 +368687,7 @@
         "company_name": "Calamos Investments",
         "id": "eb5a0fb6-8e03-4923-bdf3-46ea4a7a17ae",
         "title": "Information Technology Research Development Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -368968,7 +368783,7 @@
         "company_name": "Calamos Investments",
         "id": "84967d4b-ab14-49cd-85fd-8c8673edc612",
         "title": "IT Architecture & Sales Systems Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -375123,7 +374938,7 @@
         "company_name": "SambaNova Systems",
         "id": "22cb20f7-3ffa-407e-b57b-85ff52fd59b5",
         "title": "DFT Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -375227,7 +375042,7 @@
         "company_name": "SambaNova Systems",
         "id": "649d2c8c-a463-47e4-a52b-2245098c3b47",
         "title": "Physical Design Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -410759,7 +410574,7 @@
         "company_name": "Asana",
         "id": "13b25bb9-c043-488d-bf92-dee6acd1ef7a",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -416544,7 +416359,7 @@
         "company_name": "WSP",
         "id": "1413bde4-80fe-442c-b37e-eaf80c3b797e",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -416671,7 +416486,7 @@
         "company_name": "Infleqtion",
         "id": "e9014c8d-c8f6-4711-85e7-e93bb3c39779",
         "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416697,7 +416512,7 @@
         "company_name": "Infleqtion",
         "id": "d3af9d37-c58d-48d3-86a3-016288595b85",
         "title": "Embedded Systems Intern - Time-Sensitive Networks",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416724,7 +416539,7 @@
         "company_name": "Infleqtion",
         "id": "2d5d2857-38b6-4593-a92d-e5aca87eac88",
         "title": "Embedded Systems Intern - Distributed Online Decoders",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416798,7 +416613,7 @@
         "company_name": "Infleqtion",
         "id": "3110c179-5239-40a6-a1e8-ba315e63e819",
         "title": "QGG Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416819,7 +416634,7 @@
         "company_name": "Infleqtion",
         "id": "0b8e2309-9c13-43ee-a9b6-83e5e78b800e",
         "title": "Quantum Physicist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416840,7 +416655,7 @@
         "company_name": "Infleqtion",
         "id": "db5993e3-db90-4772-a60b-484a327a7631",
         "title": "Test Automation Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421070,7 +420885,7 @@
         "company_name": "TerraPower",
         "id": "0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
         "title": "AI Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -427878,7 +427693,7 @@
         "company_name": "Cisco",
         "id": "05e075e7-e84c-49bb-8e54-71628fe366b4",
         "title": "Software Engineer Full Stack / Backend 1 Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428646,7 +428461,7 @@
         "company_name": "Cisco",
         "id": "424007a8-1e92-408d-be25-6e8e99672fb8",
         "title": "Software Engineer Full Stack / Backend 1 Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429233,6 +429048,31 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "iA Financial Group",
+        "id": "a5cb8f45-0faa-41ca-9868-b2fe30f4acf0",
+        "title": "Investment Data Management and Governance Analyst Student Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797775575,
+        "date_posted": 1797724800,
+        "url": "https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Qu\u00e9bec City, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IA-Financial-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
