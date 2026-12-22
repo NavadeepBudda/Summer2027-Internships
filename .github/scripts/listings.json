@@ -85151,7 +85151,7 @@
         "company_name": "Savannah River National Laboratory",
         "id": "b71d71f5-3279-48fe-9484-0e2755e9f21b",
         "title": "Software Developer Undergraduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -169463,7 +169463,7 @@
         "company_name": "CIBC",
         "id": "5824240e-2adc-4a7c-9e37-ff62114f248e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -263621,7 +263621,7 @@
         "company_name": "Lowe's",
         "id": "6ef197b4-1ae6-4a42-a81e-80e6283959fd",
         "title": "PRO Services Reporting Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -281031,7 +281031,7 @@
         "company_name": "Electronic Arts",
         "id": "e77870f3-55c7-4d18-8364-57029d5adc18",
         "title": "Software Engineer Tools Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -281123,7 +281123,7 @@
         "company_name": "Hilb Group",
         "id": "59893888-211a-4a3c-9b02-8095e93f2051",
         "title": "Benefits Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -392048,7 +392048,7 @@
         "company_name": "KLA",
         "id": "86799902-d631-4976-b3cf-b9a18945c02e",
         "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -403829,7 +403829,7 @@
         "company_name": "Renesas Electronics",
         "id": "b6e0a35c-d777-4e22-8f5f-3dad52729f18",
         "title": "Reliability Stress Lab Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -403853,7 +403853,7 @@
         "company_name": "Renesas Electronics",
         "id": "889c7ca1-a7ab-42f9-a788-4731571ff285",
         "title": "Failure Analysis Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411650,7 +411650,7 @@
         "company_name": "T-Mobile",
         "id": "d5c81d8b-c787-44ed-a284-c277e61a29ab",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411671,7 +411671,7 @@
         "company_name": "T-Mobile",
         "id": "94a953c3-a4e1-41c6-99fa-9281fa6b932f",
         "title": "AI Engineering Intern - IntentCX AI Agents Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413503,7 +413503,7 @@
         "company_name": "Baxter International",
         "id": "35a690dd-9ebe-4e5f-9d90-01d57d7d17fd",
         "title": "Commercial Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -423702,7 +423702,7 @@
         "company_name": "Prophet",
         "id": "cdceba50-89bc-49e7-a733-0b49d10964ba",
         "title": "Software Engineer Intern - AI Foundry & Digital Growth",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -429832,7 +429832,7 @@
         "company_name": "Ryder System",
         "id": "896fdb2b-3da3-4863-9612-3c371efdc580",
         "title": "AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -429855,7 +429855,7 @@
         "company_name": "ManTech",
         "id": "2d6f7f8c-b1c6-4413-a298-81aaa7f4a14b",
         "title": "C/C++ Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429879,7 +429879,7 @@
         "company_name": "Centific",
         "id": "fa966e79-e537-49b5-b3a2-7f3ad2552f3b",
         "title": "Technical Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -431126,6 +431126,99 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "2236a46e-85d3-4e14-9858-a09c48d22a69",
+        "title": "Research Intern - High-Voltage Conditioning & Testing",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797932881,
+        "date_posted": 1796083200,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Element Biosciences",
+        "id": "c25d28e1-efc5-48f1-a32a-2301221e190c",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797935762,
+        "date_posted": 1797602279,
+        "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ElementBiosciences",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wawa",
+        "id": "924f239e-146a-437f-9fcc-d80a84a03c7e",
+        "title": "Business Insights and Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797941355,
+        "date_posted": 1795826809,
+        "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357",
+        "locations": [
+            "Media, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Wawa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "aeb278db-c03d-4278-ac94-31ab8c662a7d",
+        "title": "Research Intern - High-Voltage Conditioning & Testing",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797948182,
+        "date_posted": 1796083200,
+        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
