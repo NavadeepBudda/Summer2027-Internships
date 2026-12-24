@@ -163979,7 +163979,7 @@
         "company_name": "Sun Life",
         "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
         "title": "Associate Software Engineer",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -165611,7 +165611,7 @@
         "company_name": "United Parcel Service",
         "id": "1e734b13-8e70-47ad-8aa1-599b2c43392f",
         "title": "Business Analytics Intern - Americas Region",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -221047,7 +221047,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -261869,7 +261869,7 @@
         "company_name": "Axos Bank",
         "id": "488ec965-4c26-435b-8fb0-f5d676d7cab0",
         "title": "Automation Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -311092,7 +311092,7 @@
         "company_name": "Intuitive Surgical",
         "id": "a3eba704-ea56-4226-a4d4-f13d668868f0",
         "title": "AI Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -375798,7 +375798,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "6a09d1f5-a983-4dd7-8ce6-f9d07492dd77",
         "title": "Software Systems Engineer and Acquisition Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -395994,7 +395994,7 @@
         "company_name": "PNC Financial Services",
         "id": "72635ca5-7671-4247-990f-073794efc4b0",
         "title": "Product Innovation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429201,7 +429201,7 @@
         "company_name": "PNC Financial Services",
         "id": "b6461bf5-c633-4ae8-9f43-d3867628531b",
         "title": "Technology Undergraduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -432906,5 +432906,274 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lansing Board of Water & Light",
+        "id": "b114dbb3-8679-4c05-bee4-389317ac1e8b",
+        "title": "Geographical Information System Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798140252,
+        "date_posted": 1791331200,
+        "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506",
+        "locations": [
+            "Lansing, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Lansing-Board-Of-Water-And-Light",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Public Service Enterprise Group",
+        "id": "af909ffe-a2dc-4cbd-af5d-f0bcd785d494",
+        "title": "IT Intern - EAPS Integration",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798141695,
+        "date_posted": 1798141554,
+        "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors",
+        "locations": [
+            "Newark, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Public-Service-Enterprise-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Brooklyn Public Library",
+        "id": "f4bfe68d-e544-4b5e-91bf-5904b5d5d873",
+        "title": "Web Applications Intern - Web Applications",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798141526,
+        "date_posted": 1797292800,
+        "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438",
+        "locations": [
+            "Brooklyn, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Brooklyn-Public-Library",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Point72",
+        "id": "0faab56f-dd55-4f60-adb7-19e64b54f097",
+        "title": "Quantitative Researcher Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1798141321,
+        "date_posted": 1798134020,
+        "url": "https://boards.greenhouse.io/point72/jobs/8999284002",
+        "locations": [
+            "London, UK",
+            "Paris, France",
+            "Hong Kong"
+        ],
+        "company_url": "https://simplify.jobs/c/Point72",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Sunoco",
+        "id": "d856d05c-c0e9-4271-a0c0-9472fc951bfd",
+        "title": "Scheduling Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798141194,
+        "date_posted": 1797552000,
+        "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1",
+        "locations": [
+            "Newtown Square, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Sunoco",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Sunoco",
+        "id": "5855ac55-eb2a-41a7-9ebb-b4eb9cc7d87f",
+        "title": "IT Product Intern - Data and Analytics",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798141141,
+        "date_posted": 1797811200,
+        "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1",
+        "locations": [
+            "Calgary, AB, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Sunoco",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Sunoco",
+        "id": "8b54273f-9bd2-4c20-b2a4-2eccd813d02e",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798141193,
+        "date_posted": 1797552000,
+        "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Sunoco",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "2e5f7a63-9a33-4530-8ca9-6b5226cad2dd",
+        "title": "Technology Solutions Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798141141,
+        "date_posted": 1798070400,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Sunoco",
+        "id": "0887a276-dc34-4544-a3f0-e8624626974a",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798141194,
+        "date_posted": 1797552000,
+        "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics---UNB_JR_2610003377-1",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Sunoco",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lithium Americas",
+        "id": "6d682e74-3c9a-4aac-8cb5-70a65c841029",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798143133,
+        "date_posted": 1791763200,
+        "url": "https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG/job/Reno-Business-Office/Data-Analyst-Intern_JR100113",
+        "locations": [
+            "Reno, NV"
+        ],
+        "company_url": "https://simplify.jobs/c/Lithium-Americas",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SOTI",
+        "id": "b17f92a4-c691-445c-a192-006917440423",
+        "title": "Software Developer Intern - Devops",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798143046,
+        "date_posted": 1798070400,
+        "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
+        "locations": [
+            "Mississauga, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/SOTI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kaiser Permanente",
+        "id": "b4d9854f-0c40-4282-b0fd-61e56e85b0bc",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798142422,
+        "date_posted": 1798142242,
+        "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
+        "locations": [
+            "Tustin, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Kaiser-Permanente",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
