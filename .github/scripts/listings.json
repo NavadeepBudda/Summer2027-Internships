@@ -1,176 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Sieve",
-        "id": "fe2090ae-0404-47d2-89f2-e46316098fcd",
-        "title": "Software Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777367161,
-        "date_posted": 1777367033,
-        "url": "https://jobs.ashbyhq.com/sieve/b319e35e-2455-4c63-ae3d-721bc7dbffc9/application",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Sieve",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Sieve",
-        "id": "2d7d81b9-60a2-461e-bc8b-a1e8d00a3b0e",
-        "title": "Applied Research Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777367161,
-        "date_posted": 1777367032,
-        "url": "https://jobs.ashbyhq.com/sieve/2298668b-f218-435a-a497-de4fc11c5ac6/application",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Sieve",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Capital One",
-        "id": "4dc3622a-7241-40a6-ae0f-a0393f5490c4",
-        "title": "Backend Software Engineer Intern - Team Customer Acquisitions",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777385710,
-        "date_posted": 1777385185,
-        "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions---Fall-2026_R241119",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Capital-One",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Capital One",
-        "id": "968ea5d1-adef-45ab-8568-22ca880b1ae3",
-        "title": "Full Stack Software Engineer Intern - Team Integrated Storefront",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777385708,
-        "date_posted": 1777385185,
-        "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Fall-2026_R241117",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Capital-One",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "MBA",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Capital One",
-        "id": "78e473f9-fad4-4b2e-ab47-a15265b619df",
-        "title": "Full Stack Software Engineer Intern - Team Sprout",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777385680,
-        "date_posted": 1777385185,
-        "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Fall-2026_R240974",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Capital-One",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "MBA",
-            "PhD",
-            "JD",
-            "MD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Capital One",
-        "id": "69ce4f5f-3866-4c3d-9b30-2579b45dbcbe",
-        "title": "Full Stack Software Engineer Intern - Team Tachyon One",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777385777,
-        "date_posted": 1777385189,
-        "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Fall-2026_R241105",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Capital-One",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "MBA",
-            "PhD",
-            "MD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Robert Bosch Venture Capital",
-        "id": "0c9bd7b7-291a-4b2b-bc61-32fee91ab862",
-        "title": "Calibration Process Data Science Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777385341,
-        "date_posted": 1777385194,
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000123460947",
-        "locations": [
-            "Southfield, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/Bosch",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "WSP",
         "id": "c7e1b113-dc57-4fee-860f-e1a9d1025e69",
@@ -135504,7 +135334,7 @@
         "company_name": "CACI",
         "id": "5b170a7d-3303-481f-8fa2-580c9e7274b4",
         "title": "Software Engineer Co-op - Summer & Fall 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -221217,7 +221047,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -294796,7 +294626,7 @@
         "company_name": "Amazon",
         "id": "8878ddd1-1e49-42ed-bfb2-82a00cd15970",
         "title": "ASIC Engineer Early Career Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -295224,7 +295054,7 @@
         "company_name": "Amazon",
         "id": "4c1e849b-6ed3-4fc8-a84b-1f9dd177b17a",
         "title": "Associate Delivery Consultant Intern - AWS Professional Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -351381,27 +351211,6 @@
         "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Huawei",
-        "id": "f686a734-346e-428f-8765-b0f4f114ff0c",
-        "title": "Intern Researcher - AI Foundation Model Training",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1794538263,
-        "date_posted": 1777386310,
-        "url": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training",
-        "locations": [
-            "Markham, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Huawei-Tech",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Huawei",
         "id": "75ad31e5-8869-42ee-b746-6f59add9f04b",
         "title": "Researcher Intern - Agentic AI",
         "active": false,
@@ -354147,7 +353956,7 @@
         "company_name": "Shield AI",
         "id": "dcad63ca-676a-4159-a102-8c42f2d872c5",
         "title": "Engineer 1 New Grad - Software",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -363797,7 +363606,7 @@
         "company_name": "Shield AI",
         "id": "ebfeb2eb-8fcc-4883-8688-30e1f57055e0",
         "title": "Operational Analysis Intern - Operational Analysis",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -363846,7 +363655,7 @@
         "company_name": "Amazon",
         "id": "6c7a89cf-644c-4f35-aa42-f275bd7c31a7",
         "title": "Design Technologist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -377929,7 +377738,7 @@
         "company_name": "ZOLL Medical",
         "id": "f49fbeee-8f3c-4c12-9e7f-022d133abd73",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -381356,7 +381165,7 @@
         "company_name": "Amazon",
         "id": "5d7a36c9-6915-469a-9e0d-5d9f20713b84",
         "title": "Software Developer Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -404647,7 +404456,7 @@
         "company_name": "Genentech",
         "id": "91957e74-b889-4406-90ee-39b9d34fab61",
         "title": "Clinical AI Intern - AI for Biology & Translation - AIBT",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404718,7 +404527,7 @@
         "company_name": "Genentech",
         "id": "d26d835e-8acd-4cbd-aab5-66c48be7f1ec",
         "title": "2027 Summer Intern - Multimodal AI - Lab Automation",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417708,7 +417517,7 @@
         "company_name": "NetraDyne",
         "id": "c1632ebd-2b48-48d5-8772-9068b62530b0",
         "title": "AI Research & Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -422259,7 +422068,7 @@
         "company_name": "Prosper Global",
         "id": "87787d35-0687-4c78-9abb-3dc51c952331",
         "title": "Geospatial Analytics & Mapping Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -430981,7 +430790,7 @@
         "company_name": "Accenture",
         "id": "b7cd143c-9ae1-402e-9747-1158b475d3c2",
         "title": "Technology Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -431278,7 +431087,7 @@
         "company_name": "QuEra Computing",
         "id": "a0a02532-ec0f-424b-9525-a75261511079",
         "title": "Applied AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -432618,6 +432427,484 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Shield AI",
+        "id": "0c74a352-4296-467a-9bcb-81c9ed7c8465",
+        "title": "Software Integration Engineer 1 New Grad - Software Integration",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798103730,
+        "date_posted": 1796628357,
+        "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Shield AI",
+        "id": "3896a5d8-3c0f-4f45-a540-98509898a240",
+        "title": "X-BAT Engineering Avionics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798105004,
+        "date_posted": 1795564800,
+        "url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application?embed=true",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Shield AI",
+        "id": "6dd71018-be4f-4b4b-9a70-73db28cf8ee9",
+        "title": "Summer Intern - Human Machine Teaming",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798106643,
+        "date_posted": 1795132800,
+        "url": "https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e/application?embed=true",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "9854fe47-0376-4bed-8cf6-95291828f38f",
+        "title": "Quantum Science Intern - Masters, Quantum Technologies team",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798107697,
+        "date_posted": 1794008653,
+        "url": "https://amazon.jobs/en/jobs/10598841/2027-quantum-science-internship-masters-quantum-technologies-team",
+        "locations": [
+            "Boston, MA",
+            "SF",
+            "Pasadena, CA",
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cummins",
+        "id": "343283d1-a695-442e-a975-9cfbf0c12604",
+        "title": "Electronic Systems Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798111123,
+        "date_posted": 1798111023,
+        "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383",
+        "locations": [
+            "Columbus, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Cummins",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Guardant Health",
+        "id": "e760204c-700f-47b2-8867-0c37fd5b547a",
+        "title": "Performance Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798113244,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Guardant Health",
+        "id": "91d8e1a3-efb7-4784-b487-e2a495a99284",
+        "title": "Software AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798111982,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Guardant Health",
+        "id": "cc611625-786c-44f1-968d-f9c2dcc1bb4a",
+        "title": "Web Applications Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798116661,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Guardant Health",
+        "id": "8c47fcde-3861-41b1-bad1-d8c3e1331631",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798115762,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Guardant Health",
+        "id": "639b2689-416a-4683-8570-abcadc6c7cee",
+        "title": "Machine Learning Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798117955,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Guardant Health",
+        "id": "e5a34506-8a5f-4e2d-b5e2-8d5e8b4d9350",
+        "title": "Software AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798119181,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Guardant Health",
+        "id": "29e18478-ec42-4070-b1fd-954f81cf4bd5",
+        "title": "AI/Data Science Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798119181,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Guardant Health",
+        "id": "53883556-0b11-4354-ab2f-0e548e2f9806",
+        "title": "Machine Learning Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798121533,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Summit Credit Union",
+        "id": "b1c3c16e-394b-437f-ba7d-f13b219bd1f1",
+        "title": "Software/Application Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798125863,
+        "date_posted": 1798125681,
+        "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
+        "locations": [
+            "Cottage Grove, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Summit-Credit-Union",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Summit Credit Union",
+        "id": "161a9267-b2da-49e0-b4f3-672b138d8505",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798125862,
+        "date_posted": 1798125681,
+        "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
+        "locations": [
+            "Cottage Grove, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Summit-Credit-Union",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GSMA",
+        "id": "6e22fce7-1aab-443d-bd28-3843b4941234",
+        "title": "Research Associate Intern - 6G & AI Systems",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1798127842,
+        "date_posted": 1798070400,
+        "url": "https://gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/GSMA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "015c2257-09f3-4cd6-89dc-95d8e1572df8",
+        "title": "Research Intern - Robotics and Control",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798127667,
+        "date_posted": 1798127605,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Genentech",
+        "id": "49cef8db-eb43-4d6a-9cd4-42c264f37742",
+        "title": "Summer Intern - Functional Genomics, Automation",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798127484,
+        "date_posted": 1798070400,
+        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071",
+        "locations": [
+            "South SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Genentech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Evolve Technology",
+        "id": "8a941886-758f-4606-838c-624e65db1f94",
+        "title": "Applied Scientist Intern - CV & Sensor Fusion",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798126384,
+        "date_posted": 1798126276,
+        "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Evolve-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "S&P Global",
+        "id": "43b1a3e5-81e4-4a19-b8af-b8ebe4f083ef",
+        "title": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798128261,
+        "date_posted": 1798070400,
+        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/SP-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
