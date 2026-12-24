@@ -2,148 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "76de1d57-7c93-4833-89f9-17604295e2f3",
-        "title": "Software Engineer \u2013 Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356541,
-        "date_posted": 1777356386,
-        "url": "https://careers-gdms.icims.com/jobs/72240/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Fort Wayne, IN"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "445a828a-9a5b-4684-b60b-26f94095ef39",
-        "title": "Intern Engineer \u2013 Co-Op",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356541,
-        "date_posted": 1777356386,
-        "url": "https://careers-gdms.icims.com/jobs/72243/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Colorado Springs, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "23dfd13f-ecf3-41ea-b250-b3321a94cc0d",
-        "title": "Engineer Co-op Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356645,
-        "date_posted": 1777356386,
-        "url": "https://careers-gdms.icims.com/jobs/72242/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Colorado Springs, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Becton Dickinson",
-        "id": "0718fecc-0b61-46aa-a33c-44fa02cce82a",
-        "title": "Business Data Analytics Intern - Channel Coverage",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356740,
-        "date_posted": 1777356420,
-        "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-MD---Sparks---7-Loveton-Circle/Business-Data-Analytics-Intern--Channel-Coverage_R-544035",
-        "locations": [
-            "New Mexico",
-            "Washington",
-            "Kansas",
-            "Pennsylvania",
-            "North Dakota",
-            "Oregon",
-            "Delaware",
-            "Iowa",
-            "California",
-            "Washington, DC",
-            "Vermont",
-            "Wyoming",
-            "Texas",
-            "Montana",
-            "Jackson Township, NJ",
-            "Sparks, MD",
-            "Florida",
-            "Waterbury, CT",
-            "Nevada",
-            "South Carolina",
-            "South Dakota",
-            "Georgia",
-            "Concord, NH",
-            "Mississippi",
-            "Tennessee",
-            "Virginia",
-            "Arkansas",
-            "Minnesota",
-            "Colorado",
-            "Nebraska",
-            "Rhode Island",
-            "Utah",
-            "Hawaii, United States",
-            "Kentucky",
-            "West Virginia",
-            "NYC",
-            "Maryland",
-            "Wisconsin",
-            "Maine",
-            "Massachusetts",
-            "North Carolina",
-            "Oklahoma",
-            "Missouri",
-            "Ohio",
-            "Indiana",
-            "Louisiana",
-            "Alaska",
-            "Michigan",
-            "Illinois",
-            "Idaho"
-        ],
-        "company_url": "https://simplify.jobs/c/Becton-Dickinson",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "MBA"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Sieve",
         "id": "fe2090ae-0404-47d2-89f2-e46316098fcd",
         "title": "Software Engineering Intern",
@@ -141143,7 +141001,7 @@
         "company_name": "Stoke Space",
         "id": "307102b6-7bde-45af-b161-e8eab5117a56",
         "title": "Software Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -221359,7 +221217,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -262202,7 +262060,7 @@
         "company_name": "Microsoft",
         "id": "b217e2af-9105-4579-b5e6-4e5e7a8bd904",
         "title": "Research Intern - Brain-Computer Interfaces",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -293536,7 +293394,7 @@
         "company_name": "Microsoft",
         "id": "6fd97bab-5b56-4ecc-bdb4-b88b61b70ede",
         "title": "Research Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -319973,7 +319831,7 @@
         "company_name": "Microsoft",
         "id": "65c35c20-efcf-4c73-8b69-84bf4f90577b",
         "title": "Research Intern - Office of Applied Research",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -378183,7 +378041,7 @@
         "company_name": "RTX",
         "id": "8e244c2a-10fd-404a-89ce-22136a00bce1",
         "title": "Systems Engineer Co-op - Summer/Fall 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -385621,7 +385479,7 @@
         "company_name": "Grand Canyon Education",
         "id": "37c1cf6b-06e5-404a-a812-ed912cc90ed0",
         "title": "K12 Educational Development Intern - Data Analytics Student Worker",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -386599,7 +386457,7 @@
         "company_name": "Moog",
         "id": "8893717c-3cd0-4364-9d25-c81f93e53561",
         "title": "Computer Science Intern - Data Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -401018,7 +400876,7 @@
         "company_name": "Westinghouse Electric Company",
         "id": "fd81afc7-2e8c-4ba3-bee3-64de0a2f57ba",
         "title": "Summer Intern - Reporting & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404956,7 +404814,7 @@
         "company_name": "Genentech",
         "id": "e220c5ce-e541-4205-b86d-413ac66c5f3a",
         "title": "Agentic AI Intern - AI for Drug Discovery",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416917,7 +416775,7 @@
         "company_name": "Synopsys",
         "id": "93be7dbd-8e23-4a31-9929-c0e21ad1e52d",
         "title": "AI Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421149,7 +421007,7 @@
         "company_name": "Synopsys",
         "id": "204cb0ef-b094-4626-9947-3073769eb116",
         "title": "Simulation and Analysis Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421867,7 +421725,7 @@
         "company_name": "Vanderlande Industries",
         "id": "a32b719e-b507-4ecd-a63c-bf1fe1fb9826",
         "title": "Controls Support Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -423016,7 +422874,7 @@
         "company_name": "City of Philadelphia",
         "id": "97adb757-c9f9-4355-b1c3-3b6c0ec35092",
         "title": "Mixed Income Housing Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -432666,6 +432524,100 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Intuitive Surgical",
+        "id": "f5b6cbde-1abe-48fc-8fb5-fdd79f029471",
+        "title": "AI Research Intern",
+        "active": true,
+        "terms": [
+            "Winter 2026"
+        ],
+        "date_updated": 1798078143,
+        "date_posted": 1798072445,
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000168821019",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuitive-Surgical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Consumers Credit Union",
+        "id": "43c9d3d3-84b8-4e01-a604-22076d94bbe6",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798078143,
+        "date_posted": 1798078118,
+        "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22",
+        "locations": [
+            "Lake Forest, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Consumers-Credit-Union",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Consumers Credit Union",
+        "id": "0eb864e8-269a-4a89-a2e2-e2e6ba5555fd",
+        "title": "Enterprise Data Solutions Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798078169,
+        "date_posted": 1798078118,
+        "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec",
+        "locations": [
+            "Lake Forest, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Consumers-Credit-Union",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CLO Virtual Fashion",
+        "id": "6e218e60-e2d7-42ba-ad2d-90891778660c",
+        "title": "R&D Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798078047,
+        "date_posted": 1798077832,
+        "url": "https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/CLO-Virtual-Fashion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
