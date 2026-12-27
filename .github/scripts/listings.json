@@ -1,144 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "RTX",
-        "id": "cd385d8f-6fdb-4050-a460-6ee6b6f2ecb8",
-        "title": "Data Science Intern - Data Science",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777616002,
-        "date_posted": 1777615685,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage---Automne-2026---Science-des-donnes---Internship---Fall-2026---Data-Science_01841595",
-        "locations": [
-            "Longueuil, QC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "City of Charlotte",
-        "id": "c40f3fd2-137a-49ab-b53c-3c8c87dfbe54",
-        "title": "GIS Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777615763,
-        "date_posted": 1777615587,
-        "url": "https://charlottenc.wd12.myworkdayjobs.com/citgov/job/CLTW-Brookshire/GIS-Intern_JR103779",
-        "locations": [
-            "Charlotte, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/City-Of-Charlotte",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Lumentum",
-        "id": "5ab3907b-1d94-43bf-a19d-131262db3e60",
-        "title": "Embedded Software Engineer Co-op",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777615658,
-        "date_posted": 1777615311,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Embedded-Software-Engineer--Co-op-student-_2026455",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Lumentum",
-        "id": "4bd9a6ac-0f18-41dc-aeca-a71407f40f60",
-        "title": "Optical Verification Engineer Co-op/Intern",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777615399,
-        "date_posted": 1777615311,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Verification-Engineer-Co-op-Intern_2026531",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Lumentum",
-        "id": "fd34ae86-8fe2-4a53-b94d-478cb5ff3f4c",
-        "title": "Calibration and Test Software Engineer Co-op",
-        "active": false,
-        "terms": [
-            "Fall 2025"
-        ],
-        "date_updated": 1777615477,
-        "date_posted": 1777615304,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Calibration-and-Test-Software-Engineer--Co-op-Student-_2026523",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Lumentum",
-        "id": "2c3c55c5-9c0c-46fc-b916-789c7263e4a1",
-        "title": "Optical Verification Engineer Co-op/Intern",
-        "active": false,
-        "terms": [
-            "Fall 2026",
-            "Winter 2027",
-            "Spring 2027",
-            "Summer 2027"
-        ],
-        "date_updated": 1777615399,
-        "date_posted": 1777615309,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Optical-Verification-Engineer-Co-op-Intern_2026530",
-        "locations": [
-            "Ottawa, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "date_updated": 1779698795,
         "sponsorship": "Offers Sponsorship",
         "active": false,
@@ -216253,7 +216114,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -374473,7 +374334,7 @@
         "company_name": "Bank of Montreal",
         "id": "e2826a50-1d95-4c56-9ca3-5e3fe84ffa9d",
         "title": "Business Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -374496,7 +374357,7 @@
         "company_name": "Bank of Montreal",
         "id": "bf9299ac-aa72-49a9-ba23-ac1b89596bed",
         "title": "Agile Center of Excellence Co-op Intern - 4 Months",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -374542,7 +374403,7 @@
         "company_name": "Bank of Montreal",
         "id": "04b4dbd1-b727-40f2-9ac5-7dd5fe47a411",
         "title": "Product Associate Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -375203,7 +375064,7 @@
         "company_name": "Bank of Montreal",
         "id": "8e926a21-4df9-4b2d-b36c-eb60640b6d11",
         "title": "Regulatory Data Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -375226,7 +375087,7 @@
         "company_name": "Bank of Montreal",
         "id": "20121440-8762-49f1-90f5-e7338ce8e83f",
         "title": "Valuation Product Controls Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -377339,7 +377200,7 @@
         "company_name": "Bank of Montreal",
         "id": "840df014-b6ce-43ef-8117-21c0c2d793ac",
         "title": "Data Analyst Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -377409,7 +377270,7 @@
         "company_name": "Bank of Montreal",
         "id": "6d7c8aff-38bf-47ae-9a8f-d0e59340c82d",
         "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -442629,5 +442490,73 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Spotlight",
+        "id": "6ae6fedd-2bf1-4a8e-8194-1a1583ecc04f",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798339861,
+        "date_posted": 1796226642,
+        "url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor",
+        "locations": [
+            "Kansas City, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/SpotlightIO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trackman",
+        "id": "a53e79f0-6c0f-49e2-be18-b2ef76a9ab9a",
+        "title": "Baseball Data Operations Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798339148,
+        "date_posted": 1796219811,
+        "url": "https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1",
+        "locations": [
+            "Stamford, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Trackman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CLEAR",
+        "id": "898fe374-8d7c-439a-a8ae-7f501439fcdd",
+        "title": "Conversational AI & Member Experience Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798340581,
+        "date_posted": 1798337873,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
