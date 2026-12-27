@@ -1,443 +1,5 @@
 [
     {
-        "date_updated": 1779698795,
-        "sponsorship": "Offers Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://www.tesla.com/careers/search/job/internship-software-engineering-people-systems-fall-2026-269198",
-        "company_name": "Tesla",
-        "title": "Software Engineering, People Systems",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "terms": [
-            "Fall 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "Natoli74",
-        "id": "26e01598-394f-4632-bb4b-e0ad6df2e223",
-        "date_posted": 1777633240,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1779287317,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/Troy-MI---USA/Software-Test-Engineering-Intern_J000685610",
-        "company_name": "Aptiv",
-        "title": "Software Test Engineering Intern",
-        "locations": [
-            "Troy, MI"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "cd0d594d-c562-4377-8db8-d25cc59b7160",
-        "date_posted": 1777637018,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777637131,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://job-boards.eu.greenhouse.io/axiomaticai/jobs/4848121101",
-        "company_name": "Axiomatic AI",
-        "title": "Software Engineering Internship \u2013 AI/Agentic Systems",
-        "locations": [
-            "Boston, MA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "f43a9396-7c89-4fa7-bfd1-eca8533895fb",
-        "date_posted": 1777637092,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777637166,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://job-boards.eu.greenhouse.io/axiomaticai/jobs/4848128101",
-        "company_name": "Axiomatic AI",
-        "title": "Software Engineering Internship \u2013 Platform/DevOps",
-        "locations": [
-            "Boston, MA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "55023fd3-ef60-49f4-ac11-5d1fe01b0a7d",
-        "date_posted": 1777637166,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777637277,
-        "sponsorship": "Other",
-        "active": true,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.lever.co/make-rain/b45f954e-19df-45b1-8748-c8ae442a2e8b",
-        "company_name": "Rainmaker",
-        "title": "Software Engineering Intern",
-        "locations": [
-            "El Segundo, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "6030164c-e664-402f-979c-959537416807",
-        "date_posted": 1777637277,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780319640,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://resolvetech.wd1.myworkdayjobs.com/en-US/rts/job/Addison-TX/Managed-Cloud-Delivery-Intern_R1226",
-        "company_name": "Resolve Tech Solutions",
-        "title": "Managed Cloud Delivery Intern",
-        "locations": [
-            "Addison, TX"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "bb2ba49b-b37c-4e4e-a264-b92d1dbbf970",
-        "date_posted": 1777637337,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780659649,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.ashbyhq.com/vital-lyfe/43a79d8f-a8bb-4c57-a411-1bac946128af",
-        "company_name": "Vital Lyfe",
-        "title": "Software Engineering Internship",
-        "locations": [
-            "Los Angeles, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "12d4fcd1-1f8e-4f9b-a3f6-e56dc7d23baf",
-        "date_posted": 1777637403,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1779698795,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://careers-axway.icims.com/jobs/8658/cloud-systems-engineer%2c-internship/job",
-        "company_name": "Axway",
-        "title": "Cloud Systems Engineer, Internship",
-        "locations": [
-            "Scottsdale, AZ"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "bf10902d-ebad-42f4-9f59-5b38d3cf694c",
-        "date_posted": 1777637481,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777637736,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.ashbyhq.com/atomicsemi/867c67f7-20b5-4726-b9da-85a760d3851e",
-        "company_name": "Atomic Semi",
-        "title": "Infrastructure Software Engineering Intern",
-        "locations": [
-            "San Francisco, CA",
-            "Austin, TX"
-        ],
-        "terms": [
-            "Fall 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "d01c4677-7ce0-40d5-85fe-0ed50a4d160c",
-        "date_posted": 1777637736,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1781274515,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.ashbyhq.com/kira/d46f8721-f33d-4539-bb78-e07f204e8ee8",
-        "company_name": "Kira",
-        "title": "Software Engineering Intern",
-        "locations": [
-            "New York, NY"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "92837f3a-76ae-46c6-9a64-bf3ccc51ce73",
-        "date_posted": 1777637847,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1781274515,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.ashbyhq.com/kira/22b09832-e23b-44a4-9c03-46512e14499c",
-        "company_name": "Kira",
-        "title": "Software Engineering Intern",
-        "locations": [
-            "San Francisco, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "26ef7e9c-b952-43fc-9761-275d23218c4d",
-        "date_posted": 1777637892,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780659649,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://resolvetech.wd1.myworkdayjobs.com/en-US/rts/job/Addison-TX/AI---ML-Intern_R1225",
-        "company_name": "Resolve Tech Solutions",
-        "title": "AI & ML Intern",
-        "locations": [
-            "Addison, TX"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "41853be4-e0ab-4cea-b806-c93d11394fc2",
-        "date_posted": 1777638047,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1779101186,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://apply.workable.com/tmeic-corporation-americas/j/8B7205061B/",
-        "company_name": "TMEIC",
-        "title": "Intern - Applications, AI and Machine Learning",
-        "locations": [
-            "Roanoke, VA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "d026df8b-eade-4ad4-831b-9d0c8750f816",
-        "date_posted": 1777638156,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777638201,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://apply.workable.com/tmeic-corporation-americas/j/FD4C9770FF/",
-        "company_name": "TMEIC",
-        "title": "Intern - Applications, AI and Machine Learning",
-        "locations": [
-            "Roanoke, VA"
-        ],
-        "terms": [
-            "Fall 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "e0647c2a-0896-4d56-9593-5e049a2824e8",
-        "date_posted": 1777638201,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1779101186,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Master's"
-        ],
-        "url": "https://job-boards.greenhouse.io/cobaltio/jobs/8512243002",
-        "company_name": "Cobalt",
-        "title": "Data Science - Agentic AI Intern",
-        "locations": [
-            "Remote in US"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "c1b571ef-de82-4792-8035-782a245125e4",
-        "date_posted": 1777638524,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777968910,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://careers-sharpusa.icims.com/jobs/8688/summer-intern--ai-process-automation%2c-supply-chain-and-operations/job",
-        "company_name": "Sharp",
-        "title": "Summer Intern- AI Process Automation, Supply Chain and Operations",
-        "locations": [
-            "Montvale, NJ"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "e78df333-014b-4cd7-b7ed-11bb65545192",
-        "date_posted": 1777638578,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Inizio",
-        "id": "68aa4029-d995-4953-852c-bee307741639",
-        "title": "Data and Analytics Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777645261,
-        "date_posted": 1777645103,
-        "url": "https://job-boards.greenhouse.io/inizio/jobs/7874161",
-        "locations": [
-            "Manchester, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Inizio",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Fifth Third Bank",
-        "id": "faabaf0b-2bd6-4085-a57c-bf1a382ffa01",
-        "title": "Sales and Trading Intern - Sales and Trading",
-        "active": false,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1777644656,
-        "date_posted": 1777644360,
-        "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Summer-2027-Intern---Sales-and-Trading_R67914",
-        "locations": [
-            "Cincinnati, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/Fifth-Third-Bank",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Welocalize",
-        "id": "f888ed06-3182-4e4f-94b4-7763ee515470",
-        "title": "Data Science Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777644361,
-        "date_posted": 1777644253,
-        "url": "https://welocalize.wd1.myworkdayjobs.com/welocalize/job/US-remote/Data-Science-Intern_R0007663",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Welocalize",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
         "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "GE Vernova",
@@ -27479,7 +27041,7 @@
         "company_name": "NewsBreak",
         "id": "ee5e38e3-bc10-4546-b6de-d39065ac25f1",
         "title": "Research Intern - Agent Reinforcement Learning Training",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -37276,7 +36838,7 @@
         "company_name": "Rippling",
         "id": "0271dfee-afcf-4a95-ad39-156710edc8ce",
         "title": "Machine Learning Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -216114,7 +215676,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -354847,7 +354409,7 @@
         "company_name": "Eridu AI",
         "id": "f15013ab-bc88-41a1-b7fc-084a31cdfa69",
         "title": "ASIC Architecture Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -366257,7 +365819,7 @@
         "company_name": "ManTech",
         "id": "907ac2b0-1ba3-4cc3-bce0-e61334c9d123",
         "title": "C++ Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -412561,7 +412123,7 @@
         "company_name": "NetraDyne",
         "id": "c1632ebd-2b48-48d5-8772-9068b62530b0",
         "title": "AI Research & Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -425992,7 +425554,7 @@
         "company_name": "HCompany",
         "id": "1da11692-f148-4811-84a0-5cc9dae28767",
         "title": "Research Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -442558,5 +442120,330 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "07c5dd9d-1409-49c4-b614-148b14b20a6f",
+        "title": "GIS Intern - Grid Scale Renewables",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798362770,
+        "date_posted": 1798280207,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "38199247-7e32-464c-855d-a7f04cf83905",
+        "title": "AI Governance & Agent Development Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798364366,
+        "date_posted": 1798280178,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "326ab59d-8d31-46c9-a7ce-64c81a4614e0",
+        "title": "Application Integration Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798364162,
+        "date_posted": 1798280214,
+        "url": "https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "31883465-3766-474b-a6f8-fb111d17d6c1",
+        "title": "Performance Analytics Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798364162,
+        "date_posted": 1798280171,
+        "url": "https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "95458288-f6aa-4456-af8c-1e335478c3cb",
+        "title": "Application Development Intern - Grid Scale Renewables GIS",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798367438,
+        "date_posted": 1798280206,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "CLEAR",
+        "id": "878e8e77-b9e5-4039-b2ed-2dca827acb78",
+        "title": "Product Intern - Travel",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798368124,
+        "date_posted": 1798344847,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8507148",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "CLEAR",
+        "id": "45f4e4b5-073e-443f-bb99-83c390f56bed",
+        "title": "Product Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798368124,
+        "date_posted": 1798344811,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8507034",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CLEAR",
+        "id": "25c61361-a832-45f9-85f8-46bfb5d38014",
+        "title": "Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798368124,
+        "date_posted": 1798345035,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "American Industrial Transport",
+        "id": "88ffd4ee-2656-40f0-9bcd-9d7e37b07e72",
+        "title": "Software Development & Quality Assurance Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798368000,
+        "date_posted": 1798367938,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160",
+        "locations": [
+            "St Charles, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/American-Industrial-Transport",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "American Industrial Transport",
+        "id": "2b1ac3f8-c8d7-48a9-aa87-c6865a53c957",
+        "title": "Data & Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798367998,
+        "date_posted": 1798367937,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114",
+        "locations": [
+            "St Charles, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/American-Industrial-Transport",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "8266faa7-d95e-4215-ae59-f05ee2b77d77",
+        "title": "GIS Intern - Grid Scale Renewables",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798366713,
+        "date_posted": 1798280206,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)%E2%80%8B-TX-77056/1377256755/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "792204ec-07da-425d-b112-8daf29bdb2ff",
+        "title": "Performance Reporting Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798366355,
+        "date_posted": 1798280189,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "4fe9fdca-ff2d-4c87-a8d4-31510d1fee43",
+        "title": "Data Transformation Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798365061,
+        "date_posted": 1798280213,
+        "url": "https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Dare",
+        "id": "f5efc1f1-3533-4b9f-aa9b-818d5aff2407",
+        "title": "Trading Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798383986,
+        "date_posted": 1796827121,
+        "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/DareGlobal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
