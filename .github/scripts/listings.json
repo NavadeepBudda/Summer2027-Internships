@@ -1,171 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "Everlaw",
-        "id": "9b3b3bd4-91c2-4dec-a37d-b878deeb07f9",
-        "title": "Product Marketing Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777684587,
-        "date_posted": 1777684371,
-        "url": "https://job-boards.greenhouse.io/everlaw/jobs/4676680006",
-        "locations": [
-            "Oakland, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Everlaw",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Everlaw",
-        "id": "51c4a885-a755-4f56-ae3b-1cc8044eed47",
-        "title": "GTM Data Analyst Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777684551,
-        "date_posted": 1777684371,
-        "url": "https://job-boards.greenhouse.io/everlaw/jobs/4676925006",
-        "locations": [
-            "Oakland, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Everlaw",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "NewsBreak",
-        "id": "bec23b01-65ee-4433-8c1e-eb74b68e62a7",
-        "title": "Product Engineering Intern - Product Engineering",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777684922,
-        "date_posted": 1777684705,
-        "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4678159006",
-        "locations": [
-            "Mountain View, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/NewsBreak",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "MBA",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Thales",
-        "id": "9a175a51-c9ab-40f0-9a15-8b017aa8f5ce",
-        "title": "Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777683961,
-        "date_posted": 1777683912,
-        "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Plantation/Software-Engineer-Intern_R0326819-2",
-        "locations": [
-            "Plantation, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/Thales",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "TikTok",
-        "id": "676473d0-bfa3-44e7-a7a2-3bb6b424663a",
-        "title": "Product Manager Core Ads Project Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777684501,
-        "date_posted": 1777684402,
-        "url": "https://lifeattiktok.com/search/7634667327843535109",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Motorola",
-        "id": "d564cbe2-1d72-4511-b9d7-23941f576d58",
-        "title": "Web Interface Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777684428,
-        "date_posted": 1777684077,
-        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Intern---Web-Interface-Software-Engineer--2026-_R64590",
-        "locations": [
-            "LA"
-        ],
-        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Trane Technologies",
-        "id": "81bdf7c2-436c-4cda-99e3-12b63b16ab1b",
-        "title": "Brainbox AI Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777702367,
-        "date_posted": 1777702022,
-        "url": "https://careers.tranetechnologies.com/global/en/job/JR-3820",
-        "locations": [
-            "Montreal, QC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Trane-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Yai",
         "id": "dd135531-edab-4cc4-8f7e-ec2d1c3133d2",
@@ -214521,7 +214356,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -249837,7 +249672,7 @@
         "company_name": "ABB",
         "id": "f8e5913f-abf8-4eed-838d-d784c5b7907b",
         "title": "AI Engineering ERP Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -250229,7 +250064,7 @@
         "company_name": "ABB",
         "id": "fc5e6607-4ac0-4e9c-9d0d-429cb1076eee",
         "title": "AI Engineering Intern - Business Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -341342,7 +341177,7 @@
         "company_name": "Meta",
         "id": "cfdccbd3-a69e-4b33-a025-344e263dac2d",
         "title": "Research Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -366405,7 +366240,7 @@
         "company_name": "Microsoft",
         "id": "e473c3fe-63c0-4a4e-be41-a27e89b8f122",
         "title": "Research Intern - Distributed AI systems for agentic workflows",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -375017,7 +374852,7 @@
         "company_name": "Trimble",
         "id": "b3ecba47-0df2-4ed4-9de3-1ced40538176",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -375109,7 +374944,7 @@
         "company_name": "Trimble",
         "id": "b244da04-58ed-497d-96ed-ffff5f6e430b",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -412493,7 +412328,7 @@
         "company_name": "Bank of Montreal",
         "id": "c4265dc5-cc5b-456e-9afd-cf338941c13b",
         "title": "Data Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412750,7 +412585,7 @@
         "company_name": "Bank of Montreal",
         "id": "921e1cb2-1427-4a31-b163-872df75c61c8",
         "title": "Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413029,7 +412864,7 @@
         "company_name": "Bank of Montreal",
         "id": "2cbcf249-591e-461b-b7e9-8f587dca153f",
         "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413075,7 +412910,7 @@
         "company_name": "Bank of Montreal",
         "id": "10d97092-5e54-461c-a8fd-5bb2b7cf3b4d",
         "title": "Data Scientist Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413121,7 +412956,7 @@
         "company_name": "Bank of Montreal",
         "id": "0ce79688-8ef5-4ade-977c-c1f9f962eb71",
         "title": "Junior Mainframe Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413142,7 +412977,7 @@
         "company_name": "Bank of Montreal",
         "id": "0833e02a-b108-45fd-979b-26a8b08ffebb",
         "title": "Junior Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413163,7 +412998,7 @@
         "company_name": "Bank of Montreal",
         "id": "030aed57-0dbd-4ea7-b5b6-8a988f47f20c",
         "title": "Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418678,7 +418513,7 @@
         "company_name": "DensityAI",
         "id": "b23efabf-f150-4c69-9683-c456712a00c0",
         "title": "Technical Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
