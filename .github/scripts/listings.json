@@ -157201,7 +157201,7 @@
         "company_name": "Sun Life",
         "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -195966,7 +195966,7 @@
         "company_name": "Illinois Tool Works",
         "id": "4c81f85e-2b26-4deb-8711-3bf27be310ef",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -214269,7 +214269,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -262314,7 +262314,7 @@
         "company_name": "Schweitzer Engineering Laboratories",
         "id": "50be2257-187c-46a4-aedc-d35d1f37a185",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -392753,7 +392753,7 @@
         "company_name": "Scout AI",
         "id": "b0252b6d-778d-4cdb-97fd-2e8ea69a9596",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418668,7 +418668,7 @@
         "company_name": "Santander",
         "id": "446b8bc9-2a7b-4fe2-b4b5-8157c7116538",
         "title": "Digital Product Management & Transformation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418692,7 +418692,7 @@
         "company_name": "Santander",
         "id": "2c6af738-52c0-4ce6-9e9e-2fa011000f02",
         "title": "Data & Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
